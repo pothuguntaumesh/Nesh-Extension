@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Nesh AI Extension",
+  "version": "1.0",
+  "description": "AI-powered text generation and rephrasing",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "logo192.png",
+      "128": "logo192.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["static/js/content.js"]
+    }
+  ]
+}
