@@ -1,7 +1,10 @@
+import Chat from "./components/chat/Chat";
+import Modal from "./components/modal/Modal";
+
 function App() {
   return (
     <div className="App">
-      <h1>Hello, I'm nesh, your</h1>
+      <Modal top={"50%"} left={"50%"} />
     </div>
   );
 }

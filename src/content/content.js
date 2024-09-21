@@ -181,7 +181,7 @@
 // };
 
 import { createRoot } from "react-dom/client";
-import Modal from "../components/Modal";
+import Modal from "../components/modal/Modal";
 import { generateText } from "../api/apiService"; // Assuming this handles the API call
 
 // Function to create the purple dot next to the input or contentEditable div

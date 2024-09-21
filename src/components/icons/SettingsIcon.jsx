@@ -1,11 +1,12 @@
 import React from "react";
 const SettingsIcon = () => (
   <svg
-    width="16px"
-    height="16px"
+    width="20px"
+    height="20px"
     viewBox="0 0 24 24"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
+    className="cursor-pointer"
   >
     <circle cx="12" cy="12" r="3" stroke="#1C274C" strokeWidth="1.5" />
     <path

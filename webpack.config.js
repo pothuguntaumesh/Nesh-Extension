@@ -3,11 +3,11 @@ const path = require("path");
 module.exports = {
   mode: "development",
   entry: {
-    content: "./src/content/content.js", // Path to your content.js
+    content: "./src/content/content.js",
   },
   output: {
-    filename: "content.js", // Output bundled content.js to public folder
-    path: path.resolve(__dirname, "public"), // Output in public folder
+    filename: "content.js",
+    path: path.resolve(__dirname, "public"),
   },
   module: {
     rules: [
@@ -17,6 +17,10 @@ module.exports = {
         use: {
           loader: "babel-loader",
         },
+      },
+      {
+        test: /\.css$/,
+        use: ["style-loader", "css-loader", "postcss-loader"],
       },
     ],
   },

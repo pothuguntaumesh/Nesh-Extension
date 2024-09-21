@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import ReactDOM from "react-dom";
 import Modal from "./Modal";
-import { getElementPosition } from "../utils/utils";
+import { getElementPosition } from "../../utils/utils";
 
 export const ModalContainer = ({ inputElement }) => {
   const [isModalOpen, setModalOpen] = useState(true);

@@ -1,0 +1,32 @@
+/* Chat.module.css */
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 0.25rem 0;
+}
+
+.messageList {
+  overflow-y: scroll;
+  max-height: 500px;
+  margin-top: 0.5rem;
+}
+
+.messageItem {
+  background-color: #b0bec5; /* Equivalent to bg-gray-400 */
+  margin: 0.75rem 0;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  margin-left: 5rem;
+}
+
+.inputContainer {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.inputField {
+  width: 100%;
+  border: 2px solid black;
+  border-radius: 0.375rem;
+  padding: 0.5rem;
+}
